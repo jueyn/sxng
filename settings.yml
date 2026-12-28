@@ -102,7 +102,7 @@ server:
   # If your instance owns a /etc/searxng/settings.yml file, then set the following
   # values there.
 
-  secret_key: "7zLMvFCQFuMV8bZcbCX6BbrdV68SRPlo"  # Is overwritten by ${SEARXNG_SECRET}
+  secret_key: "pGRD8LNYK17r5ahjUqtdmPB9EckuSHB"  # Is overwritten by ${SEARXNG_SECRET}
   # Proxy image results through SearXNG. Is overwritten by ${SEARXNG_IMAGE_PROXY}
   image_proxy: false
   # 1.0 and 1.1 are supported
@@ -3344,6 +3344,27 @@ engines:
     shortcut: xprv
     disabled: true
     inactive: true
+
+  - name: yioop
+    engine: xpath
+    search_url: https://yioop.com/?q={query}&limit={pageno}&f=api
+    paging: true
+    first_page_num: 0
+    page_size: 10
+    categories: general
+    shortcut: yio
+    disabled: true
+    inactive: true
+    results_xpath: //div[@class='result']
+    url_xpath: ./h2/a/@href
+    title_xpath: ./h2/a
+    content_xpath: ./p
+    cookies:
+      yioopbiscuit: "something-that-looks-random"  # must be set, value doesn't matter
+    about:
+      website: https://yioop.com
+      description: "Open source PHP search engine"
+      results: HTML
 
   - name: zapmeta
     engine: xpath
