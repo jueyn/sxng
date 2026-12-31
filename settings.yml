@@ -102,7 +102,7 @@ server:
   # If your instance owns a /etc/searxng/settings.yml file, then set the following
   # values there.
 
-  secret_key: "UMVpszcf6CZU2AAvGAWxiFnmYemUJo1L"  # Is overwritten by ${SEARXNG_SECRET}
+  secret_key: "GI733CCKHGeyCT27P7gyap4fBV9jmI"  # Is overwritten by ${SEARXNG_SECRET}
   # Proxy image results through SearXNG. Is overwritten by ${SEARXNG_IMAGE_PROXY}
   image_proxy: false
   # 1.0 and 1.1 are supported
@@ -1352,6 +1352,12 @@ engines:
       use_official_api: false
       require_api_key: false
       results: JSON
+
+  - name: ibou
+    engine: ibou
+    shortcut: ib
+    disabled: true
+    inactive: true
 
   - name: iconify
     engine: iconify
