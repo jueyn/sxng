@@ -102,7 +102,7 @@ server:
   # If your instance owns a /etc/searxng/settings.yml file, then set the following
   # values there.
 
-  secret_key: "UkXqY0050O77FgJL2iaJY7H1O35ukmnW"  # Is overwritten by ${SEARXNG_SECRET}
+  secret_key: "DeSfLqgTVWuFPSROQxoSzamwUOhkIq"  # Is overwritten by ${SEARXNG_SECRET}
   # Proxy image results through SearXNG. Is overwritten by ${SEARXNG_IMAGE_PROXY}
   image_proxy: false
   # 1.0 and 1.1 are supported
@@ -2346,6 +2346,13 @@ engines:
     shortcut: st
     api_site: 'stackoverflow'
     categories: [it, q&a]
+
+  - name: staan
+    engine: staan
+    shortcut: staan
+    # read https://docs.searxng.org/dev/engines/online/staan.html
+    api_key: ""
+    inactive: true
 
   - name: stocksnap
     engine: stocksnap
